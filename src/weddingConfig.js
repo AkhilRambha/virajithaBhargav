@@ -120,7 +120,8 @@ export const weddingEventsData = [
     icon: "✧",
     date: "20 December 2026",
     time: "7:00 PM onwards",
-    venue: "Korukonda",
+    venue: "Srirasthu functional hall, Korukonda",
+    directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=Srirastu+function+hall%2C+Korukonda",
     description: "An enchanting evening of celebration, delicious feast, music, heartfelt toasts, and dancing.",
     featured: false
   }

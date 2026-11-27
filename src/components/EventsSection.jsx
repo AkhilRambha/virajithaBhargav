@@ -48,16 +48,28 @@ export default function EventsSection() {
               </div>
             </div>
 
-            {event.featured && (
+            {(event.featured || event.directionsUrl) && (
               <div className="event-action-wrap">
-                <a
-                  href={calendarUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="calendar-btn"
-                >
-                  <span>📅</span> Add to Google Calendar
-                </a>
+                {event.featured && (
+                  <a
+                    href={calendarUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="calendar-btn"
+                  >
+                    <span>📅</span> Add to Google Calendar
+                  </a>
+                )}
+                {event.directionsUrl && (
+                  <a
+                    href={event.directionsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="calendar-btn"
+                  >
+                    <span aria-hidden="true">🧭</span> Get Directions
+                  </a>
+                )}
               </div>
             )}
           </article>
